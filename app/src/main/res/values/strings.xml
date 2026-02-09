@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Nooote</string>
+    <string name="add_task">Добавить</string>
+    <string name="edit_task">Редактировать</string>
+    <string name="task_title">Название</string>
+    <string name="task_description">Описание</string>
+    <string name="task_due_date">Дата выполнения</string>
+    <string name="task_groups">Группы (через запятую)</string>
+    <string name="task_hashtags">Хэштеги (через запятую)</string>
+    <string name="save">Сохранить</string>
+    <string name="groups">Группы</string>
+    <string name="hashtags">Хэштеги</string>
+    <string name="filter_all">Все</string>
+    <string name="filter_due">По дате выполнения</string>
+    <string name="filter_created">По дате создания</string>
+    <string name="filter_group">Фильтр по группе</string>
+    <string name="filter_hashtag">Фильтр по хэштегу</string>
+    <string name="apply_filter">Применить фильтр</string>
+    <string name="delete">Удалить</string>
+    <string name="new_group">Новая группа</string>
+    <string name="new_hashtag">Новый хэштег</string>
+</resources>

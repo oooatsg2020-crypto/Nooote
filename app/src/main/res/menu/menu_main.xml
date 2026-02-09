@@ -1,0 +1,14 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_sort_created"
+        android:title="@string/filter_created" />
+    <item
+        android:id="@+id/menu_sort_due"
+        android:title="@string/filter_due" />
+    <item
+        android:id="@+id/menu_groups"
+        android:title="@string/groups" />
+    <item
+        android:id="@+id/menu_hashtags"
+        android:title="@string/hashtags" />
+</menu>
