@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#102d2b" />
+    <meta name="description" content="Сантехнические услуги в Москве и области — мастер приедет за 60 минут." />
+    <title>Тёплый кран — сантехническая помощь</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a class="brand" href="#top" aria-label="На главную">
+        <span class="brand__mark">т</span><span>тёплый кран</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#services">Услуги</a><a href="#process">Как работаем</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a>
+      </nav>
+      <div class="header__actions">
+        <a class="phone" href="tel:+74951234567"><span class="status-dot"></span> +7 495 123-45-67</a>
+        <button class="cart-button" id="cartButton" aria-label="Открыть корзину">
+          <span class="cart-icon">⌑</span><span class="cart-label">Корзина</span><span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="menu-button" id="menuButton" aria-label="Открыть меню">☰</button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero__content">
+          <div class="eyebrow"><span>●</span> Работаем ежедневно, 08:00–23:00</div>
+          <h1>Сантехник, который<br /><em>точно приедет.</em></h1>
+          <p class="hero__lead">Решаем бытовые проблемы с водой спокойно и аккуратно. Назовём цену заранее и оставим после себя порядок.</p>
+          <div class="hero__buttons">
+            <a class="button button--accent" href="#services">Выбрать услугу <span>→</span></a>
+            <button class="button button--ghost" id="consultButton">Получить консультацию</button>
+          </div>
+          <div class="hero__proof">
+            <div class="avatars" aria-hidden="true"><span>АК</span><span>М</span><span>Д</span><span>С</span></div>
+            <div><b>4,9</b> <span class="stars">★★★★★</span><small>Более 1 200 выполненных заказов</small></div>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <div class="circle-text">БЫСТРО • ЧЕСТНО • С ГАРАНТИЕЙ • </div>
+          <div class="tool-illustration" aria-label="Иллюстрация сантехнических инструментов">
+            <svg viewBox="0 0 600 650" role="img">
+              <defs>
+                <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9ded9"/><stop offset=".45" stop-color="#fff"/><stop offset="1" stop-color="#778b87"/></linearGradient>
+                <linearGradient id="red" x1="0" x2="1"><stop stop-color="#b93019"/><stop offset="1" stop-color="#f2673e"/></linearGradient>
+                <filter id="shadow"><feDropShadow dx="12" dy="18" stdDeviation="13" flood-opacity=".22"/></filter>
+              </defs>
+              <g filter="url(#shadow)" transform="rotate(-22 300 320)">
+                <rect x="247" y="266" width="105" height="326" rx="32" fill="url(#red)"/>
+                <rect x="271" y="300" width="58" height="242" rx="18" fill="#d84b2b" stroke="#f8845f" stroke-width="4"/>
+                <path d="M246 296L190 135c-8-24 2-51 24-63l35-19 34 91-24 23 43 119z" fill="url(#metal)"/>
+                <path d="M350 296l56-161c8-24-2-51-24-63l-35-19-34 91 24 23-43 119z" fill="url(#metal)"/>
+                <path d="M236 78l28 76m124-76l-28 76" stroke="#667b77" stroke-width="7" stroke-linecap="round"/>
+                <rect x="236" y="244" width="127" height="89" rx="25" fill="#182f2c"/>
+                <circle cx="299" cy="288" r="22" fill="#f3bd4a" stroke="#ffe092" stroke-width="6"/>
+                <circle cx="299" cy="288" r="7" fill="#263d39"/>
+              </g>
+            </svg>
+          </div>
+          <div class="floating-card floating-card--time"><span class="float-icon">◷</span><span><b>Приедем за 60 минут</b><small>или в удобное вам время</small></span></div>
+          <div class="floating-card floating-card--warranty"><span class="float-icon">✓</span><span><b>Гарантия 12 месяцев</b><small>на все выполненные работы</small></span></div>
+        </div>
+      </section>
+
+      <section class="features" aria-label="Преимущества">
+        <article><span>01</span><div><b>Фиксированная цена</b><p>Стоимость не изменится в процессе работы</p></div></article>
+        <article><span>02</span><div><b>Проверенные мастера</b><p>Опыт каждого специалиста — от 7 лет</p></div></article>
+        <article><span>03</span><div><b>Чистота после работ</b><p>Уберём рабочее место и вывезем мусор</p></div></article>
+      </section>
+
+      <section class="services section" id="services">
+        <div class="section-heading"><div><span class="kicker">НАШИ УСЛУГИ</span><h2>Поможем с любой<br /><em>сантехнической задачей</em></h2></div><p>Выберите нужную услугу и добавьте её в корзину. Итоговую стоимость подтвердит мастер до начала работ.</p></div>
+        <div class="service-grid" id="serviceGrid"></div>
+      </section>
+
+      <section class="process section" id="process">
+        <span class="kicker">КАК МЫ РАБОТАЕМ</span><h2>От заявки до готового результата</h2>
+        <div class="steps"><article><i>1</i><b>Оставьте заявку</b><p>На сайте или в Telegram — это займёт пару минут.</p></article><article><i>2</i><b>Согласуем детали</b><p>Уточним задачу, назовём цену и подберём время.</p></article><article><i>3</i><b>Мастер всё исправит</b><p>Приедет вовремя с нужными инструментами.</p></article><article><i>4</i><b>Проверьте работу</b><p>Оплатите после проверки и получите гарантию.</p></article></div>
+      </section>
+
+      <section class="telegram section">
+        <div><span class="kicker kicker--light">ВСЕГДА ПОД РУКОЙ</span><h2>Заказывайте мастера<br />прямо в Telegram</h2><p>Цены, свободное время и статус заказа — в одном удобном приложении.</p><a class="button button--accent" href="telegram-app.html">Открыть приложение <span>↗</span></a></div>
+        <div class="phone-mockup"><div class="phone-screen"><div class="tg-head"><span>‹</span><b>тёплый кран</b><span>•••</span></div><div class="tg-welcome"><span class="brand__mark">т</span><b>Здравствуйте!</b><small>Чем можем помочь?</small></div><div class="tg-options"><span>🚿 <b>Устранить засор</b></span><span>💧 <b>Починить протечку</b></span><span>🔧 <b>Установить сантехнику</b></span></div><button>Продолжить</button></div></div>
+      </section>
+
+      <section class="reviews section" id="reviews"><span class="kicker">ОТЗЫВЫ КЛИЕНТОВ</span><h2>Нас рекомендуют соседям</h2><div class="review-grid"><article><div class="stars">★★★★★</div><p>«Мастер приехал даже чуть раньше, быстро нашёл причину протечки. Цена ровно такая, как обещали по телефону.»</p><footer><b>Анна К.</b><span>Хамовники · 2 дня назад</span></footer></article><article><div class="stars">★★★★★</div><p>«Наконец-то сервис без сюрпризов. Аккуратно заменили смеситель и всё за собой убрали. Спасибо!»</p><footer><b>Михаил В.</b><span>Арбат · неделю назад</span></footer></article><article><div class="stars">★★★★★</div><p>«Оформила заказ через Telegram вечером, утром мастер уже был у нас. Очень удобно и спокойно.»</p><footer><b>Елена П.</b><span>Сокол · 2 недели назад</span></footer></article></div></section>
+    </main>
+
+    <footer id="contacts"><div class="brand brand--light"><span class="brand__mark">т</span><span>тёплый кран</span></div><p>Сантехническая помощь в Москве и области.<br />Ежедневно с 08:00 до 23:00.</p><div><a href="tel:+74951234567">+7 495 123-45-67</a><a href="mailto:hello@teplykran.ru">hello@teplykran.ru</a><a href="admin.html">Вход для сотрудников</a></div><small>© 2026 Тёплый кран · Политика конфиденциальности</small></footer>
+
+    <div class="overlay" id="overlay"></div>
+    <aside class="drawer" id="cartDrawer" aria-hidden="true"><div class="drawer__head"><div><span class="kicker">ВАШ ЗАКАЗ</span><h3>Корзина</h3></div><button class="close" data-close>×</button></div><div class="cart-items" id="cartItems"></div><div class="empty-cart" id="emptyCart"><span>♨</span><b>Здесь пока пусто</b><p>Добавьте услуги, которые вам нужны</p></div><div class="cart-footer" id="cartFooter"><div class="cart-total"><span>Предварительная сумма</span><b id="cartTotal">0 ₽</b></div><button class="button button--accent" id="checkoutButton">Оформить заявку →</button><small>Оплата только после выполнения работ</small></div></aside>
+
+    <dialog id="orderDialog"><button class="close dialog-close" data-dialog-close>×</button><span class="kicker">ПОЧТИ ГОТОВО</span><h3>Куда позвонить?</h3><p>Оставьте контакты — перезвоним за 5 минут, уточним детали и подтвердим стоимость.</p><form id="orderForm"><label>Ваше имя<input name="name" required placeholder="Александр" /></label><label>Телефон<input name="phone" required type="tel" placeholder="+7 999 000-00-00" /></label><button class="button button--accent" type="submit">Отправить заявку →</button></form></dialog>
+    <div class="toast" id="toast">✓ Заявка отправлена! Скоро позвоним.</div>
+    <script src="app.js"></script>
+  </body>
+</html>
